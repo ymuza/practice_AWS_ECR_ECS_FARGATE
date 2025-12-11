@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "aws-ecr-ecs-fargate"
+version = "0.1.0"
+description = "FastAPI demo for AWS ECR + ECS Fargate deployment"
+authors = ["Yamil <yamil.muza@gmail.com>"]
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.12.4"
+fastapi = "^0.124.0"
+uvicorn = { extras = ["standard"], version = "^0.38.0" }
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+ruff = "^0.6.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0"]
+build-backend = "poetry.core.masonry.api"
